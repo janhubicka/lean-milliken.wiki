@@ -5,7 +5,7 @@
 *   [Proof architecture](Proof-architecture)
 *   [Auxiliary lemmas](Geometry-and-auxiliary-lemmas)
 *   [Adversarial referee record](Adversarial-referee-record)
-*   [ATR-only consumer and cleanup](ATR-consumer-and-cleanup)
+*   [Using the library](Using-the-library)
 *   [Intrinsic finite completion](Intrinsic-finite-completion)
 *   [Publishing instructions](Publishing)
 
